@@ -486,7 +486,7 @@ export function TermsContent() {
             purchase, and is in addition to the Buyer&rsquo;s statutory rights where those apply.
           </li>
           <li><strong>Until the event ends:</strong> a refund is available on request, in full unless the host publishes a cancellation schedule for that event (Section 9.9).</li>
-          <li><strong>Bought before the event had a date:</strong> a full refund is available at any time until the date is announced, and for 7 days afterwards or until the event starts, whichever comes first (Section 9.10).</li>
+          <li><strong>Bought before the event had a date:</strong> a full refund is available at any time until the date is announced, and for 7 days afterwards or until the event starts, whichever comes first (Section 9.10). In any case you may cancel within 14 days of paying, until the event is over.</li>
           <li><strong>After the event has ended:</strong> refunds are no longer available (the escrow window has closed).</li>
           <li><strong>Event cancellation by host:</strong> all paid attendees receive an automatic full refund regardless of the timing.</li>
           <li><strong>Conversion from free to paid:</strong> not allowed once attendees have registered. Existing free attendees are not auto-converted to paid attendees.</li>
@@ -569,7 +569,7 @@ export function TermsContent() {
           <li>
             <strong>You cancel a reservation made before the event had a date (Section 9.10):</strong>{" "}
             while the date has not been announced, and for 7 days afterwards or until the event
-            starts, whichever comes first, you receive a <strong>full refund</strong> and the Seller
+            starts, whichever comes first, and in any case within 14 days of paying, you receive a <strong>full refund</strong> and the Seller
             bears the Stripe processing fee. If the host rejects your reservation instead, the
             previous point applies.
           </li>
@@ -731,8 +731,14 @@ export function TermsContent() {
           <li>
             <strong>Once the date is announced,</strong> we email you the date and the last day for a
             refund under this Section. You may obtain a full refund for <strong>7 days</strong> after
-            the announcement, or until the event starts, whichever comes first. After that, the
-            ordinary rules for event tickets apply (Sections 9.1 and 9.9).
+            the announcement, or until the event starts, whichever comes first.
+          </li>
+          <li>
+            <strong>You always have at least 14 days.</strong> If you paid before the date was
+            announced, you may cancel within 14 days of paying, without giving a reason, and receive
+            a full refund, even if the 7 days have passed. This ends when the event is over. Section
+            25.2 explains how to cancel. After these periods, the ordinary rules for event tickets
+            apply (Sections 9.1 and 9.9).
           </li>
           <li>
             <strong>If the date is not set in time,</strong> we refund you in full automatically. You
@@ -1411,10 +1417,26 @@ export function TermsContent() {
         </p>
         <p>
           For <strong>events</strong>, the law may exclude the right of withdrawal where a ticket is
-          for a specific date or period. Where you bought a ticket before the event had a date and the
-          law gives you a right of withdrawal, that right applies in addition to the refunds in
-          Section 9.10.
+          for a specific date or period. Where you bought a ticket, or gave a donation, before the
+          event had a date, you may cancel within 14 days of paying without giving a reason. By
+          paying, you ask for the event to go ahead even if it takes place within those 14 days, and
+          you acknowledge that you can no longer cancel once it is over. This applies in addition to
+          the refunds in Section 9.10, and any longer right the law gives you is not affected.
         </p>
+        <p>
+          <strong>How to cancel.</strong> Use the cancel option on the event page, or tell us in any
+          clear statement sent to{" "}
+          <a href="mailto:hello@cobuntu.com">hello@cobuntu.com</a> before the period ends. We refund
+          everything you paid, to the payment method you used, without undue delay and no later than 14
+          days after you tell us. You may use this form, but you do not have to:
+        </p>
+        <blockquote>
+          <p>
+            To Cobuntu, hello@cobuntu.com: I hereby give notice that I withdraw from my contract for
+            the following event: [event name]. Ordered on: [date]. Name: [your name]. Address: [your
+            address]. Date: [today&rsquo;s date].
+          </p>
+        </blockquote>
         <h3>25.3 Data-Protection Rights</h3>
         <p>
           Your rights over your personal data, and how Cobuntu processes it, are described in the
@@ -1478,6 +1500,13 @@ export function TermsContent() {
           Platform after the change becomes effective constitutes acceptance of the modified Terms. If
           you do not accept a material change, your remedy is to stop using the Platform, subject to any
           outstanding obligations.
+        </p>
+        <p>
+          If you sell through Cobuntu in the course of a business, we email you about any change to
+          these Terms at least 15 days before it applies to you, or earlier where you need longer to
+          adapt. You may end your agreement with us during that time. You may also accept a change
+          sooner, for example by listing something new after you receive our email. Changes that the
+          law requires at shorter notice may apply sooner.
         </p>
       </section>
 

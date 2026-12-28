@@ -50,7 +50,8 @@ export function PaymentRefundPolicyContent() {
           <li><strong>Event tickets:</strong> full refund any time <strong>until the event ends</strong>.</li>
           <li>
             <strong>Events with no date yet:</strong> full refund any time until the date is announced,
-            and for <strong>7 days after</strong> that, or until the event starts if that is sooner. If
+            and for <strong>7 days after</strong> that, or until the event starts if that is sooner. You also always have
+            at least 14 days from paying, until the event is over, without giving a reason. If
             the host doesn&rsquo;t set a date in time, we refund you automatically.
           </li>
           <li><strong>Digital products:</strong> full refund <strong>within 14 days</strong> of purchase.</li>
@@ -87,7 +88,7 @@ export function PaymentRefundPolicyContent() {
             have 60 days from the first payment to set the date, and the event must be over within 85
             days of that payment. If you miss the 60 days, everyone who paid is refunded. You pay the
             Stripe fees on those refunds, and on any a buyer asks for before the date is announced or
-            in the 7 days after.
+            in the 7 days after. Buyers always have at least 14 days from paying.
           </li>
           <li><strong>Digital products:</strong> about 14 days after the sale.</li>
           <li>
