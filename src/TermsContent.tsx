@@ -26,8 +26,7 @@
  * account, and carrying an unrecovered shortfall as a debt owed by the Seller/organiser
  * (consumer-law limits may apply where the Seller is an individual, not a business).
  * COUNSEL should also confirm Section 9.10 (payments taken before an event has a date) and
- * the matching paragraph in 25.2: whether the withdrawal exemption for leisure services on a
- * specific date is available when no date is known at purchase, and whether 7 days is enough.
+ * the matching paragraph in 25.2.
  *
  * Scope (intentional omissions, business reasons):
  * - Premium subscriptions are described only where they change a seller's fees (13.3: no
