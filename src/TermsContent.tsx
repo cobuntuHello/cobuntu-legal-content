@@ -27,6 +27,7 @@
  * (consumer-law limits may apply where the Seller is an individual, not a business).
  * COUNSEL should also confirm Section 9.10 (payments taken before an event has a date) and
  * the matching paragraph in 25.2.
+ * COUNSEL should also confirm Section 6: the authorisation to charge a saved card when the host approves.
  *
  * Scope (intentional omissions, business reasons):
  * - Premium subscriptions are described only where they change a seller's fees (13.3: no
@@ -358,23 +359,33 @@ export function TermsContent() {
       </section>
 
       <section>
-        <h2>6. Event Approval Flow (Reserve-Before-Decide)</h2>
+        <h2>6. Event Approval Flow</h2>
         <p>
           Hosts may require approval for attendance to an event. When this option is enabled and the
           event has a paid tier:
         </p>
         <ul>
-          <li>You reserve a seat by paying the ticket price up front. Your card is charged immediately at checkout.</li>
-          <li>The payment is held by Cobuntu (in escrow); it is <strong>not</strong> released to the Community while the host is still deciding.</li>
-          <li>Your application is recorded as PENDING and the host is notified.</li>
-          <li>If the host approves, your reservation becomes a regular paid attendance. The funds become eligible for the Community&rsquo;s daily payout sweep in line with our standard refund window (see Section 9.1).</li>
-          <li>If the host rejects, you are automatically refunded (see Section 9.6 for how the Stripe processing fee is handled in this case).</li>
-          <li>If you change your mind before the host has decided, you can cancel your reservation yourself from the event page and are automatically refunded. The Stripe processing fee is handled in the same way as on a rejection, except on an event sold before it had a date, where you receive a full refund (see Sections 9.6 and 9.10).</li>
+          <li>When you request a place, your card is checked and saved with our payment provider. <strong>You pay nothing at that point.</strong> By sending the request you authorise us to charge that card once, for the total shown to you, if the host approves.</li>
+          <li>Your application is recorded as PENDING, a place is held for you and the host is notified.</li>
+          <li>If the host approves, your card is charged and your place is confirmed. You pay the total you agreed to, even if the price has changed since. The funds become eligible for the Community&rsquo;s daily payout sweep in line with our standard refund window (see Section 9.1).</li>
+          <li>If the charge does not go through, your place is kept for 48 hours, or until the event ends if that is sooner, and we email you a link to pay. If you do not pay in that time, the place is released and you owe nothing.</li>
+          <li>If the host rejects your request, if you withdraw it before the host has decided, or if the host does not answer within 14 days, <strong>you are not charged</strong>.</li>
+          <li>The saved card is used for that request only and is removed when the request ends.</li>
+          <li>An order for several tickets has one card and one charge, so its tickets are approved, rejected or withdrawn together.</li>
         </ul>
         <p>
+          <strong>Requests paid when you make them.</strong> Some requests are still charged at
+          checkout: those made with a discount code, as a gift, for a recurring ticket or a payment
+          plan, or together with other items in the same order, and those made before this Section
+          took effect. Checkout shows you the payment before you confirm it. The payment is held by
+          Cobuntu (in escrow) and is <strong>not</strong> released to the Community while the host is
+          still deciding. If the host rejects the request, or you withdraw it before the host has
+          decided, you are automatically refunded as set out in Sections 9.6 and 9.10.
+        </p>
+        <p>
           The host&rsquo;s decision is final. Cobuntu does not arbitrate approval decisions. Free
-          events with approval (no paid tier) continue to use a no-payment application flow; you only
-          encounter the reservation-and-escrow model when the event has at least one paid tier.
+          events with approval (no paid tier) continue to use a no-payment application flow; a card
+          is only asked for when the event has at least one paid tier.
         </p>
 
         <h3>6.1 Event Invitations</h3>
@@ -402,7 +413,7 @@ export function TermsContent() {
           <li>
             On a paid event that requires host approval, an invited recipient who completes checkout
             is recorded as confirmed (APPROVED) immediately upon payment, skipping the
-            Reserve-Before-Decide approval queue described above. By sending the invitation, the host
+            approval step described above. By sending the invitation, the host
             has pre-approved the recipient; an explicit second approval is not required. The funds
             become eligible for payout in line with Section 9.1 (no escrow-pending hold).
           </li>
@@ -558,9 +569,13 @@ export function TermsContent() {
             <strong> You receive a full refund</strong> of the original amount you paid.
           </li>
           <li>
+            <strong>Request whose card was saved but not charged (Section 6):</strong> no payment was
+            taken, so there is nothing to refund and no fee for you, the host or the Seller.
+          </li>
+          <li>
             <strong>Refund before the sale converted to attendance</strong> (that is, on an
-            approval-gated paid event where the host rejects your reservation, or you cancel your
-            reservation yourself before the host has decided): you bear the Stripe processing fee. You
+            approval-gated paid event where you paid when you made your reservation, and the host
+            rejects it or you cancel it yourself before the host has decided): you bear the Stripe processing fee. You
             receive a refund of the original amount <strong>minus the Stripe processing fee</strong>.
             We disclose the exact net amount you will receive on the Reserve button and in the
             cancellation confirmation before you act. The host is not charged this fee; using an
@@ -758,8 +773,9 @@ export function TermsContent() {
           </li>
           <li>
             <strong>Reservations awaiting approval.</strong> If you withdraw your reservation before
-            the host has decided, you receive a full refund for as long as this Section entitles you to
-            one. If the host rejects it, Section 9.6 applies and the Stripe processing fee is deducted
+            the host has decided, you are not charged if your card was only saved (Section 6). If you
+            had already paid, you receive a full refund for as long as this Section entitles you to
+            one. If the host rejects a reservation you had already paid for, Section 9.6 applies and the Stripe processing fee is deducted
             from your refund, whether or not the event has a date.
           </li>
         </ul>
