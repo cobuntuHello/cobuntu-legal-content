@@ -370,7 +370,7 @@ export function TermsContent() {
           <li>Your application is recorded as PENDING and the host is notified.</li>
           <li>If the host approves, your reservation becomes a regular paid attendance. The funds become eligible for the Community&rsquo;s daily payout sweep in line with our standard refund window (see Section 9.1).</li>
           <li>If the host rejects, you are automatically refunded (see Section 9.6 for how the Stripe processing fee is handled in this case).</li>
-          <li>If you change your mind before the host has decided, you can cancel your reservation yourself from the event page and receive the same automatic refund.</li>
+          <li>If you change your mind before the host has decided, you can cancel your reservation yourself from the event page and are automatically refunded. The Stripe processing fee is handled in the same way as on a rejection, except on an event sold before it had a date, where you receive a full refund (see Sections 9.6 and 9.10).</li>
         </ul>
         <p>
           The host&rsquo;s decision is final. Cobuntu does not arbitrate approval decisions. Free
@@ -568,6 +568,13 @@ export function TermsContent() {
             approval gate to keep a community intentional does not incur a per-rejection cost.
           </li>
           <li>
+            <strong>You cancel a reservation made before the event had a date (Section 9.10):</strong>{" "}
+            while the date has not been announced, and for 7 days afterwards or until the event
+            starts, whichever comes first, you receive a <strong>full refund</strong> and the Seller
+            bears the Stripe processing fee. If the host rejects your reservation instead, the
+            previous point applies.
+          </li>
+          <li>
             <strong>Host cancels the entire event:</strong> the Community organiser bears the fee on
             every refund issued. All attendees receive a full refund of the original amount they paid.
           </li>
@@ -587,7 +594,9 @@ export function TermsContent() {
           The reasoning is straightforward: when a sale converts into an attendance, the Community has
           accepted the revenue and bears the operational cost of any later refund. When a sale has not
           yet converted (the host has not yet approved, or you decided not to follow through), you
-          took the reservation bet, and the small irreversible processing fee is the cost of that bet.
+          took the reservation bet, and the small irreversible processing fee is the cost of that bet. An
+          event sold before it has a date is different: you could not know whether you would be free to
+          attend, and the Seller chose to take payments on those terms.
           This protects Communities from being penalised for using approval gates to keep their
           membership intentional.
         </p>
@@ -595,7 +604,7 @@ export function TermsContent() {
           Host-side accounting: all Stripe-fee absorptions are surfaced as a separate line item on the
           organiser&rsquo;s payout summary so they remain auditable. Refunds issued before the sale
           converted (that is, pre-approval) do <strong>not</strong> appear in this line item because
-          the Community is not charged for them.
+          the Community is not charged for them, except those the Seller bears under Section 9.10.
         </p>
         <p>
           On a sale priced in a currency other than the euro, a refund or chargeback can also leave
@@ -743,9 +752,10 @@ export function TermsContent() {
             <a href="mailto:hello@cobuntu.com">hello@cobuntu.com</a>.
           </li>
           <li>
-            <strong>Reservations awaiting approval.</strong> If the host rejects your reservation, or
-            you withdraw it before the host has decided, Section 9.6 applies and the Stripe processing
-            fee is deducted from your refund, whether or not the event has a date.
+            <strong>Reservations awaiting approval.</strong> If you withdraw your reservation before
+            the host has decided, you receive a full refund for as long as this Section entitles you to
+            one. If the host rejects it, Section 9.6 applies and the Stripe processing fee is deducted
+            from your refund, whether or not the event has a date.
           </li>
         </ul>
         <p><strong>If you are the Seller:</strong></p>
@@ -769,6 +779,11 @@ export function TermsContent() {
             <strong>If you do not set the date in time,</strong> sales stop and every payment is
             refunded in full. You bear the Stripe processing fee on each refund, on the same basis as
             if you had cancelled the event (Section 9.6).
+          </li>
+          <li>
+            <strong>You bear the Stripe processing fee on refunds under this Section,</strong> including
+            when a Buyer withdraws a reservation you have not yet decided on. You are not charged when
+            you reject a reservation.
           </li>
           <li>
             <strong>You are paid after the event.</strong> Payments are held while the event has no
