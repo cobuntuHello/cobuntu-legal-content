@@ -85,8 +85,9 @@ export function PaymentRefundPolicyContent() {
           <li>
             <strong>Events with no date yet:</strong> we hold the money until the event is over. You
             have 60 days from the first payment to set the date, and the event must be over within 85
-            days of that payment. If you miss the 60 days, everyone who paid is refunded and you pay
-            the Stripe fees.
+            days of that payment. If you miss the 60 days, everyone who paid is refunded. You pay the
+            Stripe fees on those refunds, and on any a buyer asks for before the date is announced or
+            in the 7 days after.
           </li>
           <li><strong>Digital products:</strong> about 14 days after the sale.</li>
           <li>
