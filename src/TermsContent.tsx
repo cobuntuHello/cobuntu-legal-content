@@ -25,6 +25,9 @@
  * netting a refunded or charged-back amount off future payouts, debiting the connected
  * account, and carrying an unrecovered shortfall as a debt owed by the Seller/organiser
  * (consumer-law limits may apply where the Seller is an individual, not a business).
+ * COUNSEL should also confirm Section 9.10 (payments taken before an event has a date) and
+ * the matching paragraph in 25.2: whether the withdrawal exemption for leisure services on a
+ * specific date is available when no date is known at purchase, and whether 7 days is enough.
  *
  * Scope (intentional omissions, business reasons):
  * - Premium subscriptions are described only where they change a seller's fees (13.3: no
@@ -206,7 +209,7 @@ export function TermsContent() {
           is refunded with it in the same proportion as the purchase (a full refund returns the whole
           donation; a partial refund returns the same share of it), and the Community&rsquo;s
           commission on the donation is reversed accordingly. A donation given on its own may be
-          refunded by the Seller.
+          refunded by the Seller. Donations to an event that has no date yet follow Section 9.10.
         </p>
         <h3>5.4 Currency</h3>
         <p>
@@ -484,6 +487,7 @@ export function TermsContent() {
             purchase, and is in addition to the Buyer&rsquo;s statutory rights where those apply.
           </li>
           <li><strong>Until the event ends:</strong> a refund is available on request, in full unless the host publishes a cancellation schedule for that event (Section 9.9).</li>
+          <li><strong>Bought before the event had a date:</strong> a full refund is available at any time until the date is announced, and for 7 days afterwards or until the event starts, whichever comes first (Section 9.10).</li>
           <li><strong>After the event has ended:</strong> refunds are no longer available (the escrow window has closed).</li>
           <li><strong>Event cancellation by host:</strong> all paid attendees receive an automatic full refund regardless of the timing.</li>
           <li><strong>Conversion from free to paid:</strong> not allowed once attendees have registered. Existing free attendees are not auto-converted to paid attendees.</li>
@@ -514,7 +518,8 @@ export function TermsContent() {
         <h3>9.4 Refund Window Indicator</h3>
         <p>
           Whether a sale is still within its escrow window depends on the purchase type (events:
-          until the event ends; digital products: 14 days from purchase) and Cobuntu&rsquo;s internal
+          until the event ends, with the additional rules in Section 9.10 where the event had no date
+          when you paid; digital products: 14 days from purchase) and Cobuntu&rsquo;s internal
           payout schedule. The refund interface on each sale displays the current eligibility status,
           showing whether a refund is available right now and, if not, why.
         </p>
@@ -565,6 +570,11 @@ export function TermsContent() {
           <li>
             <strong>Host cancels the entire event:</strong> the Community organiser bears the fee on
             every refund issued. All attendees receive a full refund of the original amount they paid.
+          </li>
+          <li>
+            <strong>No date is set in time (Section 9.10):</strong> the Seller bears the fee on every
+            refund issued, as if they had cancelled the event. You receive a full refund, including
+            where the host had not yet decided on your reservation.
           </li>
           <li>
             <strong>Chargebacks (Section 9.5):</strong> governed by the card network. On a lost
@@ -682,7 +692,8 @@ export function TermsContent() {
           A schedule only ever reduces what a cancelling buyer receives. It does not change who may
           refund or by when, which remain as set out in Sections 9.1, 9.2 and 9.4, and it does not
           apply at all when the seller is the one who cancels: if a seller cancels an event or a
-          booking, you are refunded in full regardless of any schedule they publish.
+          booking, you are refunded in full regardless of any schedule they publish. It also does not
+          apply while you are entitled to a full refund under Section 9.10.
         </p>
         <p>
           The percentage is applied to the amount you paid, and that is the amount you receive. Where
@@ -695,6 +706,86 @@ export function TermsContent() {
           this Section limits the statutory rights described in Section 25; where a mandatory
           consumer right gives you more than a schedule does, the mandatory right applies.
         </p>
+
+        <h3>9.10 Events Without a Date</h3>
+        <p>
+          A Seller may sell tickets to an event, or accept donations for it, before its date is known.
+          The event is then shown as &ldquo;Date to be announced&rdquo;. This Section applies to every
+          payment made for an event while it has no date. It does not apply to payments a Seller makes
+          to a venue.
+        </p>
+        <p><strong>If you are a Buyer:</strong></p>
+        <ul>
+          <li>
+            <strong>Before the date is announced,</strong> you may obtain a full refund at any time,
+            for any reason.
+          </li>
+          <li>
+            <strong>Once the date is announced,</strong> we email you the date and the last day for a
+            refund under this Section. You may obtain a full refund for <strong>7 days</strong> after
+            the announcement, or until the event starts, whichever comes first. After that, the
+            ordinary rules for event tickets apply (Sections 9.1 and 9.9).
+          </li>
+          <li>
+            <strong>If the date is not set in time,</strong> we refund you in full automatically. You
+            do not need to ask, and a ticket you paid for is cancelled. If you registered for free and
+            only gave a donation, the donation is refunded and you keep your place.
+          </li>
+          <li>
+            <strong>If you bought after the date was announced,</strong> this Section does not apply
+            to your purchase, unless the Seller later withdraws the date. While the event has no date,
+            you may obtain a full refund at any time, and the 7 days run again from the new
+            announcement.
+          </li>
+          <li>
+            <strong>Donations</strong> are covered on the same terms. If the event page does not offer
+            you the refund, write to us at{" "}
+            <a href="mailto:hello@cobuntu.com">hello@cobuntu.com</a>.
+          </li>
+          <li>
+            <strong>Reservations awaiting approval.</strong> If the host rejects your reservation, or
+            you withdraw it before the host has decided, Section 9.6 applies and the Stripe processing
+            fee is deducted from your refund, whether or not the event has a date.
+          </li>
+        </ul>
+        <p><strong>If you are the Seller:</strong></p>
+        <ul>
+          <li>
+            <strong>You must accept these terms for the event first.</strong> Until the event&rsquo;s
+            owner or a co-host accepts them in the event&rsquo;s settings, an event without a date
+            cannot sell tickets or accept donations. Instalment plans and recurring tickets are not
+            available for an event without a date.
+          </li>
+          <li>
+            <strong>You have 60 days to set the date.</strong> The period runs from the first payment
+            for the event that has not been fully refunded. We remind you by email before it ends.
+          </li>
+          <li>
+            <strong>The event must be over within 85 days of that same payment.</strong> The date you
+            set must include an end time, and you may not set, or later move, the event to end after
+            that day. If that is not possible, you must cancel the event, and every Buyer is refunded.
+          </li>
+          <li>
+            <strong>If you do not set the date in time,</strong> sales stop and every payment is
+            refunded in full. You bear the Stripe processing fee on each refund, on the same basis as
+            if you had cancelled the event (Section 9.6).
+          </li>
+          <li>
+            <strong>You are paid after the event.</strong> Payments are held while the event has no
+            date, and are then released under the event settlement rule in Section 12.
+          </li>
+          <li>
+            <strong>Withdrawing a date.</strong> If you take back an announced date after people have
+            paid, you must accept these terms, and the same limits apply, counted from the first
+            payment. You may not withdraw the date once 60 days have passed since that payment.
+          </li>
+        </ul>
+        <p>
+          These limits exist because our payment processor restricts how long funds may be held before
+          they are paid out or returned. A payment that is disputed or has already been partly refunded
+          when the period ends is not refunded automatically; we resolve it individually. Nothing in
+          this Section limits the statutory rights described in Section 25.
+        </p>
       </section>
 
       <section>
@@ -705,6 +796,7 @@ export function TermsContent() {
           <li>Cobuntu maintains immutable purchase snapshots of digital products at the time of purchase, so Buyers retain perpetual access even if the host later archives or modifies the original product.</li>
           <li>Products with completed sales cannot be permanently deleted; they may be archived (hidden from the marketplace) while preserving Buyer access.</li>
           <li>Hosts must not cancel events without justifiable cause; cancelled events trigger automatic refunds and attendee notifications.</li>
+          <li>A host who takes payments for an event before it has a date must set the date, and hold the event, within the limits in Section 9.10.</li>
           <li>
             <strong>Physical items.</strong> Cobuntu holds no stock and ships nothing. The Seller
             packs and posts the item themselves, sets the postage price shown to the Buyer at
@@ -748,7 +840,7 @@ export function TermsContent() {
             update cannot withhold a Seller&rsquo;s funds indefinitely.
           </li>
           <li>The payout sweep runs daily. A sale becomes eligible for payout once its refund window has closed (see Section 9), and eligible funds are picked up by the next daily sweep. No other mechanism releases funds.</li>
-          <li><strong>Event settlement:</strong> funds from an event (ticket sales, add-ons, venue bookings and donations, together with any Community commission and referral commission earned on them) are released by the daily sweep on the day after the event ends, in one payout per event. A Buyer may request a refund until the event ends (see Section 9); the day after the event allows a report that an event did not take place to be raised before funds are released.</li>
+          <li><strong>Event settlement:</strong> funds from an event (ticket sales, add-ons, venue bookings and donations, together with any Community commission and referral commission earned on them) are released by the daily sweep on the day after the event ends, in one payout per event. A Buyer may request a refund until the event ends (see Section 9); the day after the event allows a report that an event did not take place to be raised before funds are released. Funds from an event that has no date are held until a date is set, or refunded under Section 9.10.</li>
           <li><strong>New-seller hold:</strong> to protect Buyers against fraud and chargebacks, a Member Seller&rsquo;s payouts are held for an additional buffer when they first start selling, currently 21 days from each sale. This eases to the standard payout timing once the Seller has verified their identity with Stripe and completed a few clean sales. Established Community sellers are not subject to this hold, and it does not apply to event funds, which follow the event settlement rule above.</li>
           <li>A minimum payout balance of &euro;10 applies. Balances below the minimum accumulate until they reach it; accumulated funds are released when the minimum is reached, or after 30 days at the latest.</li>
           <li>If a payout fails (for example, a Stripe transfer error, or an account not configured), Cobuntu logs the failure with a clear reason and creates a recovery payout in a subsequent sweep.</li>
@@ -1302,6 +1394,12 @@ export function TermsContent() {
           performance has begun; where the law provides otherwise, the statutory right prevails. The
           refund windows in Section 9 are contractual protections offered in addition to, and do not
           replace, any mandatory statutory rights.
+        </p>
+        <p>
+          For <strong>events</strong>, the law may exclude the right of withdrawal where a ticket is
+          for a specific date or period. Where you bought a ticket before the event had a date and the
+          law gives you a right of withdrawal, that right applies in addition to the refunds in
+          Section 9.10.
         </p>
         <h3>25.3 Data-Protection Rights</h3>
         <p>
